@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: async-await-aggressive-20
+expected_outcome: |
+  A ~20 non-blank-line Thai technical article on async/await in default aggressive tone,
+  every prose sentence ending in "ฮันนิ", with title, sections, a tagged JS code block and a short summary, saved as .md.

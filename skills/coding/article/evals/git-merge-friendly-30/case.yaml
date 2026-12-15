@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: git-merge-friendly-30
+expected_outcome: |
+  A ~30 non-blank-line Thai article comparing git merge and git rebase in a friendly, casual tone,
+  with a tagged shell code block, clear sections and a summary, saved as .md.

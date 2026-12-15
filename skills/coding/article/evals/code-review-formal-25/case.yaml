@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: code-review-formal-25
+expected_outcome: |
+  A ~25 non-blank-line formal-tone Thai article on good code review practice in a team,
+  with no "ฮันนิ" ending since the user asked for no special ending, with title, sections and a summary, saved as .md.
